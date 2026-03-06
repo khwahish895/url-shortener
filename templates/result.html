@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shortened URL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>URL Shortener</h1>
+</header>
+<div class="container">
+    <p>Original URL: <a href="{{ long_url }}" target="_blank">{{ long_url }}</a></p>
+    <p>Short URL: <a href="{{ short_url }}" target="_blank">{{ short_url }}</a></p>
+    <a href="{{ url_for('index') }}"><button>Shorten another URL</button></a>
+</div>
+</body>
+</html>
